@@ -1,0 +1,598 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3019AB022ED98B8E00EEF007 /* MacVPN_SSTPApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3019AB012ED98B8E00EEF007 /* MacVPN_SSTPApp.swift */; };
+		3019AB042ED98B8E00EEF007 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3019AB032ED98B8E00EEF007 /* ContentView.swift */; };
+		3019AB062ED98B8E00EEF007 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3019AB052ED98B8E00EEF007 /* Item.swift */; };
+		3019AB082ED98B9100EEF007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3019AB072ED98B9100EEF007 /* Assets.xcassets */; };
+		3019AB0B2ED98B9100EEF007 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3019AB0A2ED98B9100EEF007 /* Preview Assets.xcassets */; };
+		3019AB162ED98B9200EEF007 /* MacVPN_SSTPTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3019AB152ED98B9200EEF007 /* MacVPN_SSTPTests.swift */; };
+		3019AB202ED98B9200EEF007 /* MacVPN_SSTPUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3019AB1F2ED98B9200EEF007 /* MacVPN_SSTPUITests.swift */; };
+		3019AB222ED98B9200EEF007 /* MacVPN_SSTPUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3019AB212ED98B9200EEF007 /* MacVPN_SSTPUITestsLaunchTests.swift */; };
+		306DBC912EFFAEBC004A941A /* SettingsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306DBC902EFFAEBC004A941A /* SettingsManager.swift */; };
+		30A000012F00000000EEF007 /* LocalPrivilegedHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30A000002F00000000EEF007 /* LocalPrivilegedHelper.swift */; };
+		30A000032F00000000EEF007 /* RomanPasswordField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30A000022F00000000EEF007 /* RomanPasswordField.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3019AB122ED98B9200EEF007 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3019AAF62ED98B8E00EEF007 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3019AAFD2ED98B8E00EEF007;
+			remoteInfo = "MacVPN-SSTP";
+		};
+		3019AB1C2ED98B9200EEF007 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3019AAF62ED98B8E00EEF007 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3019AAFD2ED98B8E00EEF007;
+			remoteInfo = "MacVPN-SSTP";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3019AAFE2ED98B8E00EEF007 /* MacVPN-SSTP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MacVPN-SSTP.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3019AB012ED98B8E00EEF007 /* MacVPN_SSTPApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacVPN_SSTPApp.swift; sourceTree = "<group>"; };
+		3019AB032ED98B8E00EEF007 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3019AB052ED98B8E00EEF007 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		3019AB072ED98B9100EEF007 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3019AB0A2ED98B9100EEF007 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3019AB0C2ED98B9100EEF007 /* MacVPN_SSTP.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MacVPN_SSTP.entitlements; sourceTree = "<group>"; };
+		3019AB112ED98B9200EEF007 /* MacVPN-SSTPTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MacVPN-SSTPTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3019AB152ED98B9200EEF007 /* MacVPN_SSTPTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacVPN_SSTPTests.swift; sourceTree = "<group>"; };
+		3019AB1B2ED98B9200EEF007 /* MacVPN-SSTPUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MacVPN-SSTPUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3019AB1F2ED98B9200EEF007 /* MacVPN_SSTPUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacVPN_SSTPUITests.swift; sourceTree = "<group>"; };
+		3019AB212ED98B9200EEF007 /* MacVPN_SSTPUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacVPN_SSTPUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		306DBC902EFFAEBC004A941A /* SettingsManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SettingsManager.swift; sourceTree = "<group>"; };
+		30A000002F00000000EEF007 /* LocalPrivilegedHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalPrivilegedHelper.swift; sourceTree = "<group>"; };
+		30A000022F00000000EEF007 /* RomanPasswordField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RomanPasswordField.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3019AAFB2ED98B8E00EEF007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3019AB0E2ED98B9200EEF007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3019AB182ED98B9200EEF007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3019AAF52ED98B8E00EEF007 = {
+			isa = PBXGroup;
+			children = (
+				3019AB002ED98B8E00EEF007 /* MacVPN-SSTP */,
+				3019AB142ED98B9200EEF007 /* MacVPN-SSTPTests */,
+				3019AB1E2ED98B9200EEF007 /* MacVPN-SSTPUITests */,
+				3019AAFF2ED98B8E00EEF007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3019AAFF2ED98B8E00EEF007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3019AAFE2ED98B8E00EEF007 /* MacVPN-SSTP.app */,
+				3019AB112ED98B9200EEF007 /* MacVPN-SSTPTests.xctest */,
+				3019AB1B2ED98B9200EEF007 /* MacVPN-SSTPUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3019AB002ED98B8E00EEF007 /* MacVPN-SSTP */ = {
+			isa = PBXGroup;
+			children = (
+				3019AB012ED98B8E00EEF007 /* MacVPN_SSTPApp.swift */,
+				3019AB032ED98B8E00EEF007 /* ContentView.swift */,
+				3019AB052ED98B8E00EEF007 /* Item.swift */,
+				3019AB072ED98B9100EEF007 /* Assets.xcassets */,
+				3019AB0C2ED98B9100EEF007 /* MacVPN_SSTP.entitlements */,
+				306DBC902EFFAEBC004A941A /* SettingsManager.swift */,
+				30A000002F00000000EEF007 /* LocalPrivilegedHelper.swift */,
+				30A000022F00000000EEF007 /* RomanPasswordField.swift */,
+				3019AB092ED98B9100EEF007 /* Preview Content */,
+			);
+			path = "MacVPN-SSTP";
+			sourceTree = "<group>";
+		};
+		3019AB092ED98B9100EEF007 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				3019AB0A2ED98B9100EEF007 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		3019AB142ED98B9200EEF007 /* MacVPN-SSTPTests */ = {
+			isa = PBXGroup;
+			children = (
+				3019AB152ED98B9200EEF007 /* MacVPN_SSTPTests.swift */,
+			);
+			path = "MacVPN-SSTPTests";
+			sourceTree = "<group>";
+		};
+		3019AB1E2ED98B9200EEF007 /* MacVPN-SSTPUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3019AB1F2ED98B9200EEF007 /* MacVPN_SSTPUITests.swift */,
+				3019AB212ED98B9200EEF007 /* MacVPN_SSTPUITestsLaunchTests.swift */,
+			);
+			path = "MacVPN-SSTPUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3019AAFD2ED98B8E00EEF007 /* MacVPN-SSTP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3019AB252ED98B9200EEF007 /* Build configuration list for PBXNativeTarget "MacVPN-SSTP" */;
+			buildPhases = (
+				3019AAFA2ED98B8E00EEF007 /* Sources */,
+				3019AAFB2ED98B8E00EEF007 /* Frameworks */,
+				3019AAFC2ED98B8E00EEF007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MacVPN-SSTP";
+			productName = "MacVPN-SSTP";
+			productReference = 3019AAFE2ED98B8E00EEF007 /* MacVPN-SSTP.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3019AB102ED98B9200EEF007 /* MacVPN-SSTPTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3019AB282ED98B9200EEF007 /* Build configuration list for PBXNativeTarget "MacVPN-SSTPTests" */;
+			buildPhases = (
+				3019AB0D2ED98B9200EEF007 /* Sources */,
+				3019AB0E2ED98B9200EEF007 /* Frameworks */,
+				3019AB0F2ED98B9200EEF007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3019AB132ED98B9200EEF007 /* PBXTargetDependency */,
+			);
+			name = "MacVPN-SSTPTests";
+			productName = "MacVPN-SSTPTests";
+			productReference = 3019AB112ED98B9200EEF007 /* MacVPN-SSTPTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3019AB1A2ED98B9200EEF007 /* MacVPN-SSTPUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3019AB2B2ED98B9200EEF007 /* Build configuration list for PBXNativeTarget "MacVPN-SSTPUITests" */;
+			buildPhases = (
+				3019AB172ED98B9200EEF007 /* Sources */,
+				3019AB182ED98B9200EEF007 /* Frameworks */,
+				3019AB192ED98B9200EEF007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3019AB1D2ED98B9200EEF007 /* PBXTargetDependency */,
+			);
+			name = "MacVPN-SSTPUITests";
+			productName = "MacVPN-SSTPUITests";
+			productReference = 3019AB1B2ED98B9200EEF007 /* MacVPN-SSTPUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3019AAF62ED98B8E00EEF007 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					3019AAFD2ED98B8E00EEF007 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					3019AB102ED98B9200EEF007 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 3019AAFD2ED98B8E00EEF007;
+					};
+					3019AB1A2ED98B9200EEF007 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 3019AAFD2ED98B8E00EEF007;
+					};
+				};
+			};
+			buildConfigurationList = 3019AAF92ED98B8E00EEF007 /* Build configuration list for PBXProject "MacVPN-SSTP" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3019AAF52ED98B8E00EEF007;
+			productRefGroup = 3019AAFF2ED98B8E00EEF007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3019AAFD2ED98B8E00EEF007 /* MacVPN-SSTP */,
+				3019AB102ED98B9200EEF007 /* MacVPN-SSTPTests */,
+				3019AB1A2ED98B9200EEF007 /* MacVPN-SSTPUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3019AAFC2ED98B8E00EEF007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3019AB0B2ED98B9100EEF007 /* Preview Assets.xcassets in Resources */,
+				3019AB082ED98B9100EEF007 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3019AB0F2ED98B9200EEF007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3019AB192ED98B9200EEF007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3019AAFA2ED98B8E00EEF007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				306DBC912EFFAEBC004A941A /* SettingsManager.swift in Sources */,
+				30A000012F00000000EEF007 /* LocalPrivilegedHelper.swift in Sources */,
+				30A000032F00000000EEF007 /* RomanPasswordField.swift in Sources */,
+				3019AB042ED98B8E00EEF007 /* ContentView.swift in Sources */,
+				3019AB062ED98B8E00EEF007 /* Item.swift in Sources */,
+				3019AB022ED98B8E00EEF007 /* MacVPN_SSTPApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3019AB0D2ED98B9200EEF007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3019AB162ED98B9200EEF007 /* MacVPN_SSTPTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3019AB172ED98B9200EEF007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3019AB202ED98B9200EEF007 /* MacVPN_SSTPUITests.swift in Sources */,
+				3019AB222ED98B9200EEF007 /* MacVPN_SSTPUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3019AB132ED98B9200EEF007 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3019AAFD2ED98B8E00EEF007 /* MacVPN-SSTP */;
+			targetProxy = 3019AB122ED98B9200EEF007 /* PBXContainerItemProxy */;
+		};
+		3019AB1D2ED98B9200EEF007 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3019AAFD2ED98B8E00EEF007 /* MacVPN-SSTP */;
+			targetProxy = 3019AB1C2ED98B9200EEF007 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3019AB232ED98B9200EEF007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3019AB242ED98B9200EEF007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		3019AB262ED98B9200EEF007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "MacVPN-SSTP/MacVPN_SSTP.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "\"MacVPN-SSTP/Preview Content\"";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.evencj11.MacVPN-SSTP";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3019AB272ED98B9200EEF007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "MacVPN-SSTP/MacVPN_SSTP.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "\"MacVPN-SSTP/Preview Content\"";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.evencj11.MacVPN-SSTP";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3019AB292ED98B9200EEF007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.evencj11.MacVPN-SSTPTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacVPN-SSTP.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MacVPN-SSTP";
+			};
+			name = Debug;
+		};
+		3019AB2A2ED98B9200EEF007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.evencj11.MacVPN-SSTPTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacVPN-SSTP.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MacVPN-SSTP";
+			};
+			name = Release;
+		};
+		3019AB2C2ED98B9200EEF007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.evencj11.MacVPN-SSTPUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "MacVPN-SSTP";
+			};
+			name = Debug;
+		};
+		3019AB2D2ED98B9200EEF007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.evencj11.MacVPN-SSTPUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "MacVPN-SSTP";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3019AAF92ED98B8E00EEF007 /* Build configuration list for PBXProject "MacVPN-SSTP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3019AB232ED98B9200EEF007 /* Debug */,
+				3019AB242ED98B9200EEF007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3019AB252ED98B9200EEF007 /* Build configuration list for PBXNativeTarget "MacVPN-SSTP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3019AB262ED98B9200EEF007 /* Debug */,
+				3019AB272ED98B9200EEF007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3019AB282ED98B9200EEF007 /* Build configuration list for PBXNativeTarget "MacVPN-SSTPTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3019AB292ED98B9200EEF007 /* Debug */,
+				3019AB2A2ED98B9200EEF007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3019AB2B2ED98B9200EEF007 /* Build configuration list for PBXNativeTarget "MacVPN-SSTPUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3019AB2C2ED98B9200EEF007 /* Debug */,
+				3019AB2D2ED98B9200EEF007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3019AAF62ED98B8E00EEF007 /* Project object */;
+}
